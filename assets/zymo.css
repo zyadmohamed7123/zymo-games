@@ -124,3 +124,8 @@ footer.site{margin-top:50px;border-top:1px solid var(--line);background:var(--bg
 .empty{text-align:center;color:var(--muted);padding:36px 10px}
 @media(max-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.hero{min-height:260px}.logo span.name{display:none}.player{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* SEO text block under the player */
+.seo-text p{font-size:1.04rem;line-height:2.1;margin:0 0 .8em;color:var(--text,#e8ecf5)}
+.seo-text h2{font-size:1.25rem}
+@media(max-width:560px){.seo-text p{font-size:1rem;line-height:2}}
