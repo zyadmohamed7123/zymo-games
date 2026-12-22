@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zymo-games.netlify.app/sitemap.xml
